@@ -26,6 +26,14 @@ Aplicación para el seguimiento de entrenamientos que permite listar los entrena
 * ESLint
 * Tailwind CSS
 
+## Evidencias
+
+**Cobertura de pruebas unitarias (100%)**
+![Cobertura 100%](./capturas/cobertura-100.png)
+
+**Pruebas E2E con Cypress (4 pruebas)**
+![Cypress E2E](./capturas/cypress-4-pruebas.png)
+
 ## Instalación y ejecución
 1. Clonar el repositorio:
    ```bash
