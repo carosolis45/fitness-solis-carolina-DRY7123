@@ -28,11 +28,15 @@ Aplicación para el seguimiento de entrenamientos que permite listar los entrena
 
 ## Evidencias
 
+**Pruebas unitarias pasando (Jest + RTL)**
+![Pruebas Unitarias](./capturas/pruebas-unitarias.png)
+
 **Cobertura de pruebas unitarias (100%)**
 ![Cobertura 100%](./capturas/cobertura-100.png)
 
 **Pruebas E2E con Cypress (4 pruebas)**
 ![Cypress E2E](./capturas/cypress-4-pruebas.png)
+
 
 ## Instalación y ejecución
 1. Clonar el repositorio:
