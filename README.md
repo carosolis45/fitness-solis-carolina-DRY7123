@@ -37,6 +37,9 @@ Aplicación para el seguimiento de entrenamientos que permite listar los entrena
 **Pruebas E2E con Cypress (4 pruebas)**
 ![Cypress E2E](./capturas/cypress-4-pruebas.png)
 
+**Detalle del entrenamiento (GraphQL)**
+![Detalle GraphQL](./capturas/detalle-graphql.png)
+
 
 ## Instalación y ejecución
 1. Clonar el repositorio:
