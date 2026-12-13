@@ -8,19 +8,23 @@ export default function EntrenamientoDetalle() {
   const [detalles, setDetalles] = useState(null);
   const [entrenamiento, setEntrenamiento] = useState(null);
   const [cargando, setCargando] = useState(true);
+  const [error, setError] = useState(false);
 
   useEffect(() => {
     Promise.all([
       obtenerEntrenamientos(),
       obtenerDetallesGraphQL(id)
-    ]).then(([lista, det]) => {
-      setEntrenamiento(lista.find(e => e.id === id));
-      setDetalles(det);
-      setCargando(false);
-    });
+    ])
+      .then(([lista, det]) => {
+        setEntrenamiento(lista.find(e => e.id === id));
+        setDetalles(det);
+      })
+      .catch(() => setError(true))
+      .finally(() => setCargando(false));
   }, [id]);
 
   if (cargando) return <div className="text-center mt-20 text-xl text-[#4caf50]">Cargando detalles... 💪</div>;
+  if (error) return <div className="text-center mt-20 text-red-500">Error al cargar el detalle.</div>;
   if (!entrenamiento) return <div className="text-center mt-20 text-red-500">Entrenamiento no encontrado.</div>;
 
   return (

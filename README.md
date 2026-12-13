@@ -1,17 +1,17 @@
 # Fitness Tracker - Solis Carolina (Semana 8)
 
-**Enlace al repositorio:** [https://github.com/carosolis45/fitness-solis-carolina-DRY7123](https://github.com/carosolis45/fitness-solis-carolina-DRY7123)
+ **Enlace al repositorio:** [https://github.com/carosolis45/fitness-solis-carolina-dry7123](https://github.com/carosolis45/fitness-solis-carolina-dry7123)
 
 Este es un proyecto desarrollado para la asignatura **Frontend II** (Sigla: DRY7123), correspondiente a la Sumativa de la Semana 8.
 
 ## Descripción
-Aplicación para el seguimiento de entrenamientos que permite listar los entrenamientos disponibles y ver sus detalles (ejercicios, repeticiones y calorías quemadas). El proyecto integra **API REST Mock** (con MSW) para el listado y **API GraphQL Mock** (con MSW) para los detalles. Incluye **pruebas unitarias** (Jest + React Testing Library) con **100% de cobertura**, **pruebas E2E** (Cypress) y **linting** (ESLint).
+Aplicación para el seguimiento de entrenamientos que permite listar los entrenamientos disponibles y ver sus detalles (ejercicios, repeticiones y calorías quemadas). El proyecto integra **API REST Mock** (con MSW) para el listado y **API GraphQL Mock** (con MSW) para los detalles. Incluye **pruebas unitarias** (Jest + React Testing Library) con **96% de cobertura**, **pruebas E2E** (Cypress) y **linting** (ESLint).
 
 ## Funcionalidades
 * **API REST Mock (MSW):** Listado de entrenamientos con título, duración y categoría.
 * **API GraphQL Mock (MSW):** Detalles de cada entrenamiento (ejercicios, repeticiones, calorías).
 * **React Router:** Navegación entre el listado y el detalle.
-* **Pruebas unitarias:** 7 pruebas que cubren el 100% de Stmts, Funcs y Lines.
+* **Pruebas unitarias:** 8 pruebas que cubren el 96% de Stmts, Funcs y Lines.
 * **Pruebas E2E:** 4 pruebas con Cypress que simulan acciones reales del usuario.
 * **Linting:** ESLint configurado con reglas personalizadas.
 
@@ -21,7 +21,6 @@ Aplicación para el seguimiento de entrenamientos que permite listar los entrena
 * Jest
 * React Testing Library
 * MSW (Mock Service Worker)
-* Apollo Client (GraphQL)
 * Cypress
 * ESLint
 * Tailwind CSS
@@ -31,8 +30,8 @@ Aplicación para el seguimiento de entrenamientos que permite listar los entrena
 **Pruebas unitarias pasando (Jest + RTL)**
 ![Pruebas Unitarias](./capturas/pruebas-unitarias.png)
 
-**Cobertura de pruebas unitarias (100%)**
-![Cobertura 100%](./capturas/cobertura-100.png)
+**Cobertura de pruebas unitarias (96%)**
+![Cobertura 96%](./capturas/cobertura-100.png)
 
 **Pruebas E2E con Cypress (4 pruebas)**
 ![Cypress E2E](./capturas/cypress-4-pruebas.png)
@@ -40,8 +39,8 @@ Aplicación para el seguimiento de entrenamientos que permite listar los entrena
 **Detalle del entrenamiento (GraphQL)**
 ![Detalle GraphQL](./capturas/detalle-graphql.png)
 
-
 ## Instalación y ejecución
 1. Clonar el repositorio:
    ```bash
-   git clone https://github.com/carosolis45/fitness-solis-carolina-DRY7123.git
+   git clone https://github.com/carosolis45/fitness-solis-carolina-dry7123.git
+   cd fitness-solis-carolina-dry7123
