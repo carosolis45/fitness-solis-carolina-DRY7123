@@ -1,6 +1,6 @@
 # Fitness Tracker - Solis Carolina (Semana 8)
 
- **Enlace al repositorio:** [https://github.com/carosolis45/fitness-solis-carolina-dry7123](https://github.com/carosolis45/fitness-solis-carolina-dry7123)
+**Enlace al repositorio:** [https://github.com/carosolis45/fitness-solis-carolina-dry7123](https://github.com/carosolis45/fitness-solis-carolina-dry7123)
 
 Este es un proyecto desarrollado para la asignatura **Frontend II** (Sigla: DRY7123), correspondiente a la Sumativa de la Semana 8.
 
@@ -32,6 +32,9 @@ Aplicación para el seguimiento de entrenamientos que permite listar los entrena
 
 **Cobertura de pruebas unitarias (96%)**
 ![Cobertura 96%](./capturas/cobertura-100.png)
+
+**Reporte visual de cobertura (96.36% Stmts, 95% Funcs, 97.91% Lines)**
+![Cobertura Visual](./capturas/cobertura-visual.png)
 
 **Pruebas E2E con Cypress (4 pruebas)**
 ![Cypress E2E](./capturas/cypress-4-pruebas.png)
